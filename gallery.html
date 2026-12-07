@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nobel Legacy | Winners</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">✦</span>
+                <span>Nobel Legacy</span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle Navigation">
+                ☰
+            </button>
+
+            <ul class="nav-menu">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li class="dropdown">
+
+                    <a href="about.html">About ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About Nobel Prize</a></li>
+                        <li><a href="categories.html">Award Categories</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+
+                </li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+        <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+<div class="carousel-item active" data-bs-interval="10000">
+
+    <img
+        src="https://cdn.thecollector.com/wp-content/uploads/2023/05/who-are-the-most-famous-nobel-prize-winners.jpg"
+        class="d-block w-100"
+        alt="Nobel Winners"
+    >
+</div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img
+                    src="https://www.weareteachers.com/wp-content/uploads/Nobel-Prize-Winners.jpg"
+                    class="d-block w-100"
+                    alt="Nobel Prize Winners"
+                >
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img
+                    src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/201710/women-nobel-winners-647_101317030905.jpg?VersionId=YK75rMRsaDwmxskIGBBxvcgX5UPvR4vs&size=690:388"
+                    class="d-block w-100"
+                    alt="Women Nobel Winners"
+                >
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+
+        <!-- =========================
+             WINNERS SECTION
+        ========================== -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <p class="eyebrow">
+                        Nobel Laureates
+                    </p>
+
+                    <h2>
+                        Search and Explore Nobel Prize Winners
+                    </h2>
+
+                    <p class="lead">
+                        Discover inspiring people whose work changed
+                        science, literature, peace, medicine, and society.
+                    </p>
+
+                </div>
+
+                <!-- Search and Filter -->
+
+                <div class="filters reveal">
+
+                    <input
+                        type="search"
+                        id="winnerSearch"
+                        placeholder="Search winners by name, country or category..."
+                    >
+
+                    <select id="categoryFilter">
+                        <option value="All">All Categories</option>
+                        <option value="Physics">Physics</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Medicine">Medicine</option>
+                        <option value="Literature">Literature</option>
+                        <option value="Peace">Peace</option>
+                        <option value="Economic Sciences">Economic Sciences</option>
+                    </select>
+
+                </div>
+
+                <!-- Winners will be added by JavaScript -->
+
+                <div
+                    class="card-grid"
+                    id="winnerCards"
+                >
+                </div>
+
+            </div>
+
+        </section>
+                <!-- =========================
+            QUOTE SECTION
+        ========================== -->
+
+<section class="quote-section">
+
+    <div class="quote-box active-quote">
+        <p>"One child, one teacher, one book, and one pen can change the world."</p>
+        <h4>— Malala Yousafzai</h4>
+    </div>
+
+    <div class="quote-box">
+        <p>"Nothing in life is to be feared, it is only to be understood."</p>
+        <h4>— Marie Curie</h4>
+    </div>
+
+    <div class="quote-box">
+        <p>"Peace begins with a smile."</p>
+        <h4>— Mother Teresa</h4>
+    </div>
+
+</section>
+
+        <!-- =========================
+             WINNER MODAL
+        ========================== -->
+
+        <div class="modal" id="winnerModal">
+
+            <div class="modal-content">
+
+                <button class="modal-close">
+                    ×
+                </button>
+
+                <div id="modalBody">
+                    <!-- Winner details will appear here -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h3>Nobel Legacy</h3>
+                <p>
+                    An educational website dedicated to the Nobel Prize,
+                    its history, categories, laureates, and global impact
+                    on humanity.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="categories.html">Categories</a>
+                <a href="winners.html">Winners</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div>
+                <h4>Connect With Us</h4>
+
+                <div class="socials">
+                    <a href="https://www.instagram.com/accounts/login/" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://github.com/login" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://twitter.com/i/flow/login" target="_blank" aria-label="Twitter">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                       <a
+                        href="https://pk.linkedin.com/"
+                        target="_blank"
+                        aria-label="Twitter"
+                    >
+                       <i class="fa-brands fa-linkedin"></i>    
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Nobel Legacy. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
