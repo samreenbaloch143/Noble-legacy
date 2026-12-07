@@ -4,8 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search a curated selection of Nobel laureates by name, country, category, and award year.">
+    <meta name="theme-color" content="#120b03">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <title>Nobel Legacy | Winners</title>
+    <title>Nobel Legacy | Laureates</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,10 +22,6 @@
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Bootstrap -->
-    <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 
     <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
@@ -79,49 +78,6 @@
 
     <main>
 
-        <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
-
-        <div class="carousel-inner">
-
-<div class="carousel-item active" data-bs-interval="10000">
-
-    <img
-        src="https://cdn.thecollector.com/wp-content/uploads/2023/05/who-are-the-most-famous-nobel-prize-winners.jpg"
-        class="d-block w-100"
-        alt="Nobel Winners"
-    >
-</div>
-
-            <div class="carousel-item" data-bs-interval="3000">
-                <img
-                    src="https://www.weareteachers.com/wp-content/uploads/Nobel-Prize-Winners.jpg"
-                    class="d-block w-100"
-                    alt="Nobel Prize Winners"
-                >
-            </div>
-
-            <div class="carousel-item" data-bs-interval="3000">
-                <img
-                    src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/201710/women-nobel-winners-647_101317030905.jpg?VersionId=YK75rMRsaDwmxskIGBBxvcgX5UPvR4vs&size=690:388"
-                    class="d-block w-100"
-                    alt="Women Nobel Winners"
-                >
-            </div>
-
-        </div>
-
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
-
-    </div>
-
         <!-- =========================
              WINNERS SECTION
         ========================== -->
@@ -136,13 +92,18 @@
                         Nobel Laureates
                     </p>
 
-                    <h2>
-                        Search and Explore Nobel Prize Winners
-                    </h2>
+                    <h2>Explore Nobel Prize Laureates</h2>
 
                     <p class="lead">
-                        Discover inspiring people whose work changed
-                        science, literature, peace, medicine, and society.
+                        Explore a curated selection of laureates and filter
+                        by name, country, award field, or year.
+                    </p>
+
+                    <p class="gallery-note">
+                        This is a selected gallery, not a complete or live
+                        laureate database. For official profiles and current
+                        records, visit
+                        <a href="https://www.nobelprize.org/" target="_blank" rel="noopener noreferrer">NobelPrize.org</a>.
                     </p>
 
                 </div>
@@ -154,14 +115,23 @@
                     <input
                         type="search"
                         id="winnerSearch"
-                        placeholder="Search winners by name, country or category..."
+                        placeholder="Search laureates by name, country or category..."
+                        aria-label="Search laureates by name, country, or category"
                     >
 
-                    <select id="categoryFilter">
+                    <input
+                        type="number"
+                        id="yearFilter"
+                        min="1901"
+                        placeholder="Award year"
+                        aria-label="Filter laureates by award year"
+                    >
+
+                    <select id="categoryFilter" aria-label="Filter laureates by Nobel Prize field">
                         <option value="All">All Categories</option>
                         <option value="Physics">Physics</option>
                         <option value="Chemistry">Chemistry</option>
-                        <option value="Medicine">Medicine</option>
+                        <option value="Physiology or Medicine">Physiology or Medicine</option>
                         <option value="Literature">Literature</option>
                         <option value="Peace">Peace</option>
                         <option value="Economic Sciences">Economic Sciences</option>
@@ -174,6 +144,9 @@
                 <div
                     class="card-grid"
                     id="winnerCards"
+                    role="region"
+                    aria-label="Laureate search results"
+                    aria-live="polite"
                 >
                 </div>
 
@@ -240,40 +213,32 @@
                     its history, categories, laureates, and global impact
                     on humanity.
                 </p>
+                <p class="footer-disclaimer">
+                    Independent educational project; not affiliated with the Nobel Foundation.
+                </p>
             </div>
 
             <div>
                 <h4>Quick Links</h4>
                 <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                <a href="categories.html">Categories</a>
-                <a href="winners.html">Winners</a>
-                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About Nobel Prize</a>
+                <a href="categories.html">Award Categories</a>
+                <a href="gallery.html">Laureate Gallery</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="contact.html">Contact</a>
+                <a href="sitemap.html">Sitemap</a>
             </div>
 
             <div>
-                <h4>Connect With Us</h4>
-
-                <div class="socials">
-                    <a href="https://www.instagram.com/accounts/login/" target="_blank" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-
-                    <a href="https://github.com/login" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-
-                    <a href="https://twitter.com/i/flow/login" target="_blank" aria-label="Twitter">
-                        <i class="fab fa-x-twitter"></i>
-                    </a>
-                       <a
-                        href="https://pk.linkedin.com/"
-                        target="_blank"
-                        aria-label="Twitter"
-                    >
-                       <i class="fa-brands fa-linkedin"></i>    
-                    </a>
-                </div>
+                <h4>The Nobel Prize at a Glance</h4>
+                <ul class="footer-facts">
+                    <li><strong>1901</strong><span>First prizes awarded</span></li>
+                    <li><strong>Six fields</strong><span>Recognized today</span></li>
+                    <li><strong>10 December</strong><span>Nobel Day ceremonies</span></li>
+                </ul>
+                <a class="footer-source" href="https://www.nobelprize.org/" target="_blank" rel="noopener noreferrer">
+                    Official Nobel Prize website
+                </a>
             </div>
 
         </div>
@@ -285,7 +250,5 @@
     </footer>
 
     <script src="script.js"></script>
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
